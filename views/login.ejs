@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+     <style>
+        body{
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+        }
+        form{
+            display: flex;
+            flex-direction: column;
+            height: 60vh;
+            width: 30vh;
+            border-radius: 12px;
+            box-shadow: 0 0 10px 20px rgba(0,0,0,0.2);
+        }
+        form input{
+            width: 90%;
+            display: flex;
+            margin-left: auto;
+            margin-right: auto;
+            border: 1px solid ghostwhite;
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 10px;
+
+        }
+        .form{
+            display: flex;
+            align-items: center;
+        }
+        .form button{
+            height: 10vh;
+            width: 20vh;
+            border-radius: 12px;
+            transition: 0.2s;
+        }
+
+
+    </style>
+</head>
+<body>
+    <h1>Login</h1>
+    <div class="forms" >
+        <form method="post" action="/login" >
+        <input type="username" name="username" placeholder="Enter username" required>
+        <input type="password" name="password" placeholder="Enter password" required>
+        <input type="submit" placeholder="Submit">
+    </form>
+     <p>New user<a href="./signup">Create a account</a></p>
+    <p> <%= msg %> </p>
+    </div>
+    
+</body>
+</html>
